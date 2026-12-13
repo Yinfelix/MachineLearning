@@ -1,0 +1,5 @@
+method,n_clusters,noise_ratio,ARI,NMI,silhouette,CH,DB,n_evaluated,time_s
+KMeans (k=8),8,0.0,0.233,0.5047,0.0106,22.73,4.2932,1483,11.7
+"GMM (k=8, diag)",8,0.0,0.0724,0.2138,-0.0012,11.84,6.2183,1483,3.1
+Agglomerative (ward),8,0.0,0.1783,0.3902,0.0122,22.71,3.4536,1483,0.8
+DBSCAN (eps=0.6),1,0.0013,-0.0,0.0027,,,,1481,0.0

@@ -1,0 +1,39 @@
+{
+  "random_state": 42,
+  "main_classes": [
+    "comp.graphics",
+    "comp.sys.ibm.pc.hardware",
+    "rec.autos",
+    "rec.motorcycles",
+    "rec.sport.baseball",
+    "rec.sport.hockey",
+    "sci.med",
+    "sci.space"
+  ],
+  "class_groups": {
+    "计算机": [
+      "comp.graphics",
+      "comp.sys.ibm.pc.hardware"
+    ],
+    "机动车": [
+      "rec.autos",
+      "rec.motorcycles"
+    ],
+    "体育": [
+      "rec.sport.baseball",
+      "rec.sport.hockey"
+    ],
+    "科学": [
+      "sci.med",
+      "sci.space"
+    ]
+  },
+  "min_chars_after_clean": 50,
+  "split_ratio": "train 60% / val 20% / test 20%",
+  "label_usage": "标签仅用于分层抽样与最终评价；不进入特征、不参与模型选择",
+  "files": {
+    "20ng_main.parquet": "20 Newsgroups 8 类主线",
+    "20ng_full.parquet": "20 Newsgroups 全部 20 类（规模/难度验证）",
+    "ag_news.parquet": "AG News 4 类，4 万条抽样"
+  }
+}
