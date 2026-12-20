@@ -1,0 +1,4 @@
+dataset,original,short,duplicates,total,train,val,test
+20ng_main,7911,476,18,7417,4450,1483,1484
+20ng_full,18846,1051,75,17720,10632,3544,3544
+ag_news,40000,10,26,39964,23978,7993,7993

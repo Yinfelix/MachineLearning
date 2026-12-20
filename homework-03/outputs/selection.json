@@ -1,0 +1,8 @@
+{
+  "k": 8,
+  "dim": 10,
+  "linkage": "ward",
+  "covariance": "full",
+  "eps": 0.2380058259231527,
+  "min_samples": 3
+}

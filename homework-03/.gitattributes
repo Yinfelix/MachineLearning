@@ -1,0 +1,3 @@
+outputs/*.csv text
+outputs/*.txt text
+outputs/*.json text
